@@ -1,0 +1,396 @@
+{
+  "districts": [
+    {
+      "name": "Vizianagaram",
+      "first": [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unpaid": 0,
+      "gap": 0,
+      "added": 0,
+      "simulated": 0
+    },
+    {
+      "name": "Visakhapatnam",
+      "first": [
+        116,
+        27,
+        418,
+        12,
+        214,
+        0.96
+      ],
+      "last": [
+        116,
+        28,
+        427,
+        25,
+        405,
+        0,
+        21,
+        328,
+        1.64
+      ],
+      "unpaid": 22,
+      "gap": 77,
+      "added": 38,
+      "simulated": 366
+    },
+    {
+      "name": "East Godavari",
+      "first": [
+        3650,
+        1012,
+        1835,
+        250,
+        480,
+        6.61
+      ],
+      "last": [
+        3650,
+        1227,
+        2206,
+        1097,
+        1998,
+        7,
+        807,
+        1476,
+        21.35
+      ],
+      "unpaid": 208,
+      "gap": 522,
+      "added": 261,
+      "simulated": 1737
+    },
+    {
+      "name": "West Godavari",
+      "first": [
+        3841,
+        1589,
+        2558,
+        878,
+        1450,
+        23.23
+      ],
+      "last": [
+        3841,
+        1717,
+        2729,
+        1694,
+        2691,
+        11,
+        1611,
+        2563,
+        42.62
+      ],
+      "unpaid": 38,
+      "gap": 128,
+      "added": 64,
+      "simulated": 2627
+    },
+    {
+      "name": "Krishna",
+      "first": [
+        5490,
+        2478,
+        4548,
+        439,
+        618,
+        11.61
+      ],
+      "last": [
+        5490,
+        3646,
+        6268,
+        2914,
+        5045,
+        21,
+        2032,
+        3523,
+        57.66
+      ],
+      "unpaid": 1223,
+      "gap": 1522,
+      "added": 761,
+      "simulated": 4284
+    },
+    {
+      "name": "Guntur",
+      "first": [
+        6062,
+        20,
+        43,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        6062,
+        20,
+        43,
+        20,
+        42,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unpaid": 1,
+      "gap": 42,
+      "added": 21,
+      "simulated": 21
+    },
+    {
+      "name": "Prakasam",
+      "first": [
+        11549,
+        5176,
+        7006,
+        5169,
+        6996,
+        276.61
+      ],
+      "last": [
+        11549,
+        5177,
+        7010,
+        5172,
+        7002,
+        69,
+        5171,
+        6999,
+        276.69
+      ],
+      "unpaid": 8,
+      "gap": 3,
+      "added": 1,
+      "simulated": 7000
+    },
+    {
+      "name": "SPSR Nellore",
+      "first": [
+        15840,
+        7759,
+        10867,
+        7099,
+        9919,
+        186.16
+      ],
+      "last": [
+        15840,
+        8020,
+        11208,
+        7745,
+        10832,
+        51,
+        7617,
+        10650,
+        199.81
+      ],
+      "unpaid": 376,
+      "gap": 182,
+      "added": 91,
+      "simulated": 10741
+    },
+    {
+      "name": "YSR Kadapa",
+      "first": [
+        50041,
+        32647,
+        43575,
+        27300,
+        35502,
+        1462.21
+      ],
+      "last": [
+        54585,
+        34671,
+        46574,
+        32774,
+        43787,
+        440,
+        31873,
+        42511,
+        1709.79
+      ],
+      "unpaid": 2787,
+      "gap": 1276,
+      "added": 638,
+      "simulated": 43149
+    },
+    {
+      "name": "Kurnool",
+      "first": [
+        150,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        150,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unpaid": 0,
+      "gap": 0,
+      "added": 0,
+      "simulated": 0
+    },
+    {
+      "name": "Anantapuramu",
+      "first": [
+        157,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        157,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unpaid": 0,
+      "gap": 0,
+      "added": 0,
+      "simulated": 0
+    },
+    {
+      "name": "Chittoor",
+      "first": [
+        1674,
+        735,
+        1449,
+        661,
+        1279,
+        16.94
+      ],
+      "last": [
+        1674,
+        740,
+        1459,
+        735,
+        1450,
+        5,
+        724,
+        1431,
+        18.63
+      ],
+      "unpaid": 9,
+      "gap": 19,
+      "added": 9,
+      "simulated": 1440
+    }
+  ],
+  "recovery": 0.5,
+  "capacity": 0.5,
+  "sensitivity": [
+    [
+      0.0,
+      0
+    ],
+    [
+      0.25,
+      939
+    ],
+    [
+      0.5,
+      1884
+    ],
+    [
+      0.75,
+      1884
+    ],
+    [
+      1.0,
+      1884
+    ]
+  ],
+  "fields05": [
+    "Indent qtl",
+    "Registered qtl",
+    "Registered farmers",
+    "Distributed qtl",
+    "Distributed farmers",
+    "Subsidy INR lakh"
+  ],
+  "fields12": [
+    "Indent qtl",
+    "Registered qtl",
+    "Registered farmers",
+    "Paid qtl",
+    "Paid farmers",
+    "Non-subsidy payment INR lakh",
+    "Distributed qtl",
+    "Distributed farmers",
+    "Subsidy INR lakh"
+  ],
+  "published05": [
+    98585,
+    51442,
+    72299,
+    41807,
+    56458,
+    1984.34
+  ],
+  "published12": [
+    103129,
+    55245,
+    77924,
+    52176,
+    73252,
+    605,
+    49854,
+    69481,
+    2328.2
+  ],
+  "source05": "https://apagrisnet.gov.in/2020/weekly/June/weekly_report_%28Rabi%29_12_06-01-2021.pdf",
+  "source12": "https://apagrisnet.gov.in/2020/weekly/June/weekly_report_%28Rabi%29_13_12-01-2021.pdf",
+  "historical_benchmark": {
+    "opening_registration_distribution_gap": 15841,
+    "registered_count_change": 5625,
+    "distributed_count_change": 13023,
+    "change_divided_by_opening_gap": 0.8221071902026387,
+    "interpretation": "Descriptive snapshot changes; not linked cohorts or KAVACH effects."
+  },
+  "totals": {
+    "registered": 77924,
+    "paid": 73252,
+    "reported_distributed": 69481,
+    "gap": 3771,
+    "simulated_additions": 1884,
+    "simulated_distributed": 71365,
+    "remaining_gap": 1887
+  }
+}

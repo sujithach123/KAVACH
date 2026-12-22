@@ -1,0 +1,37 @@
+# Local PostgreSQL integration environment, bound to loopback.
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: kavach
+      POSTGRES_USER: kavach
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kavach -d kavach"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  api:
+    build: .
+    environment:
+      KAVACH_ENV: development
+      KAVACH_SECRET: ${KAVACH_SECRET:?Set KAVACH_SECRET in .env}
+      DATABASE_URL: postgresql://kavach:${POSTGRES_PASSWORD}@db:5432/kavach
+      PUBLIC_ORIGIN: http://127.0.0.1:8000
+      KAVACH_TRUSTED_PROXY_IPS: ${KAVACH_TRUSTED_PROXY_IPS:-}
+      AUTH_CLEANUP_INTERVAL_SECONDS: ${AUTH_CLEANUP_INTERVAL_SECONDS:-3600}
+      OTP_DELIVERY: ${OTP_DELIVERY:-disabled}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID:-}
+      TWILIO_AUTH_TOKEN: ${TWILIO_AUTH_TOKEN:-}
+      TWILIO_MESSAGING_SERVICE_SID: ${TWILIO_MESSAGING_SERVICE_SID:-}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+volumes:
+  postgres_data:

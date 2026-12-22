@@ -1,0 +1,9 @@
+{
+  "name": "kavach-pilot",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write backend/static/app.js backend/static/languages.js backend/browser_tests/connected_api.cjs frontend/test_model.cjs",
+    "format:check": "prettier --check backend/static/app.js backend/static/languages.js backend/browser_tests/connected_api.cjs frontend/test_model.cjs"
+  },
+  "devDependencies": {"prettier": "3.6.2"}
+}
