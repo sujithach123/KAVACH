@@ -1,0 +1,12 @@
+# Impeccable skill — project installation
+
+Installed the supplied Impeccable skill, version 4.13.16 (launcher engine manifest 0.1.51), in `.agents/skills/impeccable/` from the user's archive. The original skill, references, platform launchers and license are included. This is a project-local agent skill, not a runtime dependency of KAVACH. No global settings, auto-run hooks or remote repository were changed.
+
+For a compatible coding agent, open this directory as the project root and invoke Impeccable. The project AGENTS.md points at its skill and the project design/product context. The launcher may fetch a checksum-pinned platform engine when first run. The context command was attempted once in this environment and timed out; its executable engine was not installed or verified. Do not assume the CLI, automated measurements, or screenshot tools are available. No launcher binary cache is included.
+
+## Applied pass
+Mode: Operate, polish/refinement. Retained KAVACH's established royal blue, national farmer flow, backend operations and original research prototype. Reworked account entry to prioritize actual sign-in, registration and recovery; removed decorative orbit effect; added password visibility and persistent inline errors. Desktop role navigation uses a side rail, mobile uses a native section selector; farmer navigation remains two straightforward task tabs. Tables, statuses, focus, reduced motion, wrapping, and language typography share a single tokenized CSS system.
+
+Bundled IBM Plex Sans and script-specific Noto Sans as self-hosted WOFF fonts, with corresponding licenses. Coverage check: all 595 unique characters in the translation dictionary have a glyph in the normal-weight bundled fonts; this is not proof of correct shaping or native language translation. All listed body/state contrast pairs exceed 4.5:1 in token-level checks; control border on white is 3.17:1. Browser visual contrast, responsive layout, keyboard/screen-reader and glyph shaping still need on-device testing.
+
+Verification: 16 existing backend tests pass; connected frontend renderer and HTTP mutation tests pass; historical simulation and original view checks pass. Chromium executable absent, so full browser screenshot and interaction QA could not be performed. Four languages retain partial dictionary coverage and English fallbacks; native-speaker review and real provider deployment remain pending.
